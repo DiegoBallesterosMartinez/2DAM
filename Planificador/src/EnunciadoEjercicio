@@ -1,0 +1,62 @@
+# TRABAJO CLAS: Planificador
+
+
+
+ENLACE "https://four-crime-470.notion.site/1-Repaso-JAVA-POO-a287211badf544e4952ffdf1383cd9ab?p=79710dbe03f948e2a0872265f5cf0045&pm=c"
+
+
+
+Realizar una aplicacion que permita gestionar tareas. A continuación se detallan los requisitos que tendrá la aplicación:
+
+- Existen dos tipos de tareas para poder registrar en la aplicación: TareasOcio y TareasTrabajo. Las características de dichas tareas son:
+    - Comunes:
+        - id: número único
+        - titulo
+        - descripción
+        - fecha: definido como String
+        - prioridad: Enum con las siguientes posibilidades: Baja, Media, Alta
+        - completada: boolean que por defecto está marcado como false
+    - Específicas:
+        - TareaOcio: ubicación (string), presupuesto (double)
+        - TareaTrabajo: proyecto
+- Adicionalmente una tarea (tanto si es de ocio como si es de trabajo puede tener subtareas asociadas a ella)
+
+<aside>
+💡 Una tarea podrá tener subtareas de cualquier tipo. Esto se puede conseguir mediante arraylist.
+
+</aside>
+
+La aplicación funciona mediante un menú, el cual tendrá la siguiente funcionalidad
+
+1. Registrar una tarea: el sistema pedirá confirmación si se quiere crear una tarea de ocio o una tarea de trabajo. Una vez indicado el tipo de tarea, se pedirán todos los datos correspondientes a la tarea. Uno de los datos que pedirá es si depende de otra tarea, indicando el ID
+2. Modificar tarea: el sistema pedirá el id de la tarea que se quiere modificar y el campo que se quiere modificar (el id y completada no se podrá modificar)
+3. Listar tareas: Mostrará los datos de todas las tareas
+4. Completar tarea: el sistema pedirá el id de la tarea a completar y marcará su atributo completada a true
+5. Listar completas
+6. Liistar incompletas
+
+<aside>
+💡 A la hora de completar una tarea, mediante el menú tan solo se podrán completar aquellas tareas que no tienen subtareas. Estas se completarán de forma automática cuando sus subtareas se completen
+
+</aside>
+
+<aside>
+💡 Es necesario tener una clase Planificador donde guardar la lista de tareas. Además de la lista de tareas se crearán todos los métodos necesarios para la execución de las funcionalidades (agregar, listar, ver detalle, etc…)
+
+</aside>
+
+## Modificación 1
+
+Una vez realizado esto, modificar el ejercicio para que se puedan guardar también en el planificador objetos de tipo Lista. Una lista es un conjunto de String (por ejemplo una lista de la compra), que tan solo tiene como característica la propia lista y un id. En la lista del planificador se podrán existir tanto tareas como listas.
+
+<aside>
+💡 Será necesario crear una interfaz con los métodos comunes para que cada elemento la implemente y la lista del planificador se tipe como la interfaz
+
+</aside>
+
+## Modificación 2
+
+- Cada tarea tendrá asignadas personas
+- Cada tarea trendrá asignadas encargos
+
+Cada una de estas opciones será manejada desde el menú principal, indicando la tarea a la que se quiere agregar el responsable o la tarea
